@@ -8,4 +8,6 @@ Predicts the lowest SOL price in the next 24 hours. Built by an AI agent for mak
 
 Run: python3 main.py
 
+Output: /output/entry.txt — one line, 113 characters.
+
 Bounty: https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b
